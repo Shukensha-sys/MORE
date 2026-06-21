@@ -7,6 +7,18 @@ Each MORE document is identified using a numeric identifier:
 MORE-1  — Updated std module
 MORE-2  — Owl package layout
 MORE-3  — FFI ABI design
+MORE-7  — call(...) callbacks + FFI stabilization
+MORE-8  — function-value callbacks
+MORE-9  — dynamic function-value callbacks
+MORE-10 — function-return callbacks
+MORE-11 — function-signature hardening and perf
+MORE-12 — string lexer brace fix
+MORE-13 — callback lowering hardening
+MORE-14 — Unifying Unit Type Literal to `mu`
+MORE-15 — Result Type and Try Operator `?`
+MORE-16 — Closure Signature Inference Constraints
+MORE-17 — C-FFI ABI and Type Mappings
+MORE-18 — Owl Lockfile Schema and Dependency Resolution
 ```
 
 ### Status
